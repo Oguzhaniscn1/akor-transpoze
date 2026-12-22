@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akor Transpoze</title>
+  <meta name="description" content="Şarkı akorlarını istediğin tona taşı, kapoya göre basılacak akorları gör.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎸</text></svg>">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header>
+    <h1>Akor Transpoze</h1>
+    <p>Şarkını yapıştır, tonunu değiştir. Akorlar sözlerin üstünde kalır.</p>
+  </header>
+  <main>
+    <section class="ayarlar" aria-label="Ayarlar">
+      <div class="ton">
+        <button id="asagi" type="button" aria-label="Yarım ses aşağı">−</button>
+        <output id="ton" aria-label="Ton farkı (yarım ses)">0</output>
+        <button id="yukari" type="button" aria-label="Yarım ses yukarı">+</button>
+      </div>
+      <label>Kapo <select id="kapo"></select></label>
+      <label><input id="bemol" type="checkbox"> Bemol kullan (Bb)</label>
+      <button id="sifirla" type="button">Sıfırla</button>
+      <button id="kopyala" type="button" class="ana">Kopyala</button>
+      <span id="durum" role="status"></span>
+    </section>
+    <div class="sayfalar">
+      <section>
+        <label for="giris">Şarkı</label>
+        <textarea id="giris" spellcheck="false" wrap="off"></textarea>
+      </section>
+      <section>
+        <h2>Basılacak akorlar</h2>
+        <pre id="cikti" tabindex="0"></pre>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="js/uygulama.js"></script>
+</body>
+</html>

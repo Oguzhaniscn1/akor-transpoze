@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light dark;
+  --zemin: light-dark(#f6f3ee, #1b1917);
+  --yuzey: light-dark(#fffdfa, #262320);
+  --yazi: light-dark(#2a2522, #ece6df);
+  --soluk: light-dark(#6c625a, #ada297);
+  --cizgi: light-dark(#d9d1c7, #433d37);
+  --vurgu: light-dark(#a63d1f, #f0916f);
+  --vurgu-yazi: light-dark(#ffffff, #1b1917);
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1100px; padding: 2rem 1rem; background: var(--zemin); color: var(--yazi); font: 1rem/1.5 system-ui, sans-serif; }
+h1 { margin: 0; font-size: 1.9rem; letter-spacing: -.02em; }
+header p { margin: .25rem 0 1.5rem; color: var(--soluk); }
+h2, .sayfalar label { display: block; margin: 0 0 .5rem; font-size: .95rem; font-weight: 600; }
+.ayarlar { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-bottom: 1.25rem; }
+.ton { display: flex; align-items: center; }
+#ton { min-width: 3rem; text-align: center; font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+button, select { min-height: 2.5rem; padding: 0 .9rem; border: 1px solid var(--cizgi); border-radius: 8px; background: var(--yuzey); color: inherit; font: inherit; cursor: pointer; }
+.ton button { width: 2.75rem; padding: 0; font-size: 1.3rem; }
+button:hover { border-color: var(--vurgu); }
+.ana { background: var(--vurgu); border-color: var(--vurgu); color: var(--vurgu-yazi); font-weight: 600; }
+:focus-visible { outline: 2px solid var(--vurgu); outline-offset: 2px; }
+#durum { color: var(--soluk); }
+.sayfalar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+textarea, pre { width: 100%; height: 60vh; min-height: 18rem; margin: 0; padding: 1rem; overflow: auto; border: 1px solid var(--cizgi); border-radius: 8px; background: var(--yuzey); color: inherit; font: .95rem/1.6 ui-monospace, Menlo, Consolas, monospace; white-space: pre; resize: none; }
+.akor { color: var(--vurgu); font-weight: 700; }
+@media (max-width: 700px) {
+  .sayfalar { grid-template-columns: minmax(0, 1fr); }
+  textarea, pre { height: 40vh; min-height: 14rem; font-size: 1rem; }
+}
