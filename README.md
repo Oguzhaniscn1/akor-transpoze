@@ -4,6 +4,8 @@
 
 **[Canlı demoyu aç](https://oguzhaniscn1.github.io/akor-transpoze/)**
 
+[![Akor Transpoze ekran görüntüsü](docs/ekran-goruntusu.png)](https://oguzhaniscn1.github.io/akor-transpoze/)
+
 ## Özellikler
 
 - Tonu yarım ses adımlarla değiştirme
